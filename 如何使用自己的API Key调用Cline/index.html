@@ -19,19 +19,19 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"hawken-im.github.io","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.25.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"default","show_result":false},"fold":{"enable":false,"height":500},"language":false,"highlight_theme":"normal"},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="⏳ 约2分钟 · 563汉字+78词    【编者注】 本文原版以「爱加油（aijia.you）」作为 API 示例平台，该平台已于 2026 年 6 月停止运营。本文已更新为产品中立方案，所有 API 配置示例改用官方&#x2F;主流平台。  本文介绍如何用自己的 API Key 驱动 Cline，把算力主权握在自己手里。  延伸阅读：BYOK 算力主权：AI 时代最值得学会的一件事（之一）">
+    <meta name="description" content="⏳ 约2分钟 · 563汉字+78词【编者注】 本文原版以「爱加油（aijia.you）」作为 API 示例平台，该平台已于 2026 年 6 月停止运营。本文已更新为产品中立方案，所有 API 配置示例改用官方&amp;#x2F;主流平台。 本文介绍如何用自己的 API Key 驱动 Cline，把算力主权握在自己手里。 延伸阅读： BYO……">
 <meta property="og:type" content="article">
 <meta property="og:title" content="如何使用自己的API Key调用Cline（BYOK实战指南）">
 <meta property="og:url" content="https://hawken-im.github.io/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/index.html">
 <meta property="og:site_name" content="Hawken.im">
-<meta property="og:description" content="⏳ 约2分钟 · 563汉字+78词    【编者注】 本文原版以「爱加油（aijia.you）」作为 API 示例平台，该平台已于 2026 年 6 月停止运营。本文已更新为产品中立方案，所有 API 配置示例改用官方&#x2F;主流平台。  本文介绍如何用自己的 API Key 驱动 Cline，把算力主权握在自己手里。  延伸阅读：BYOK 算力主权：AI 时代最值得学会的一件事（之一）">
+<meta property="og:description" content="⏳ 约2分钟 · 563汉字+78词【编者注】 本文原版以「爱加油（aijia.you）」作为 API 示例平台，该平台已于 2026 年 6 月停止运营。本文已更新为产品中立方案，所有 API 配置示例改用官方&amp;#x2F;主流平台。 本文介绍如何用自己的 API Key 驱动 Cline，把算力主权握在自己手里。 延伸阅读： BYO……">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://hawken-im.github.io/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/api-config.png">
 <meta property="og:image" content="https://hawken-im.github.io/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-act-diff-models.png">
 <meta property="og:image" content="https://hawken-im.github.io/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-mode-gemini-pro.png">
 <meta property="og:image" content="https://hawken-im.github.io/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/preferred-language-chinese.png">
 <meta property="article:published_time" content="2026-03-27T18:09:59.000Z">
-<meta property="article:modified_time" content="2026-12-01T03:58:54.342Z">
+<meta property="article:modified_time" content="2026-12-01T04:27:38.177Z">
 <meta property="article:author" content="Hawken">
 <meta property="article:tag" content="AI">
 <meta property="article:tag" content="BYOK">
@@ -238,7 +238,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-11-30 20:58:54" itemprop="dateModified" datetime="2026-11-30T20:58:54-07:00">2026-11-30</time>
+      <time title="修改时间：2026-11-30 21:27:38" itemprop="dateModified" datetime="2026-11-30T21:27:38-07:00">2026-11-30</time>
     </span>
 
   
@@ -303,7 +303,7 @@
 <h3 id="第三步：配置-Cline"><a href="#第三步：配置-Cline" class="headerlink" title="第三步：配置 Cline"></a>第三步：配置 Cline</h3><p>打开 Cline 设置（侧栏齿轮图标）→ API Provider，填写：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">API Provider : OpenAI Compatible</span><br><span class="line">Base URL     : （填上表对应平台的 Base URL）</span><br><span class="line">API Key      : （填你的 Key）</span><br><span class="line">Model ID     : （填对应模型名，见下）</span><br></pre></td></tr></table></figure>
 
-<img src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/api-config.png" class="" title="API配置">
+<img loading="lazy" decoding="async" src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/api-config.png" class="" title="API配置">
 
 <p><strong>常用模型名：</strong></p>
 <ul>
@@ -316,14 +316,14 @@
 <li><strong>Plan Mode</strong>（讨论需求、拆分任务）：用<strong>推理型</strong>模型，如 <code>deepseek-reasoner</code> 或 Gemini 2.5 Pro</li>
 <li><strong>Act Mode</strong>（具体写代码、改文件）：用<strong>快速型</strong>模型，如 <code>deepseek-chat</code> 或 Gemini Flash</li>
 </ul>
-<img src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-act-diff-models.png" class="" title="不同模型配置">
-<img src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-mode-gemini-pro.png" class="" title="Plan和Act模式">
+<img loading="lazy" decoding="async" src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-act-diff-models.png" class="" title="不同模型配置">
+<img loading="lazy" decoding="async" src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/plan-mode-gemini-pro.png" class="" title="Plan和Act模式">
 
 <p>这个组合在质量和成本之间取得很好的平衡。</p>
 <h2 id="设置中文偏好语言"><a href="#设置中文偏好语言" class="headerlink" title="设置中文偏好语言"></a>设置中文偏好语言</h2><p>在 Cline 设置 → Custom Instructions，加一行：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">请用中文回复。</span><br></pre></td></tr></table></figure>
 
-<img src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/preferred-language-chinese.png" class="" title="中文语言设置">
+<img loading="lazy" decoding="async" src="/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84API%20Key%E8%B0%83%E7%94%A8Cline/preferred-language-chinese.png" class="" title="中文语言设置">
 
 <h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>通过本文，你完成了：</p>
 <ol>
